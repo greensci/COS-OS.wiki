@@ -1,0 +1,1 @@
+The COS name came from my idea to make a OS but with C# and well, i found COSMOS! and well, so if the os i made with C#, im going to name it: COS, C# Operative System! :) 
