@@ -6,6 +6,8 @@ How to modify a File:
 
 How to run a file:
 
+![Captura de pantalla 2022-10-14 173044](https://user-images.githubusercontent.com/109924369/195947081-286a3d89-fa0d-495c-9a3c-a2dc9a1db3fe.png)
+
 ![Captura de pantalla 2022-10-14 172917](https://user-images.githubusercontent.com/109924369/195946930-0e7207f8-0f84-4b8f-a927-63df54f941d7.png)
 
 and more :)
